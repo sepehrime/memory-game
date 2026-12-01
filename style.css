@@ -1,11 +1,37 @@
 h1 {
   text-align: center;
   font-family: "Courier New", Courier, monospace;
+  font-size: xx-large;
+  padding: 50px;
 }
-h2 {
-  text-align: center;
-  color: aquamarine;
+.red {
+  background-color: red;
 }
-.em {
-  margin: 10px;
+.green {
+  background-color: #3bc72e;
+}
+.yellow {
+  background-color: yellow;
+}
+.blue {
+  background-color: blue;
+}
+.btn {
+  aspect-ratio: 1/1;
+  width: 100%;
+  border-radius: 16px;
+}
+.btn-grid {
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  max-width: 400px;
+  margin: 0 auto;
+}
+.btn:hover {
+  filter: brightness(1.1);
+}
+.btn:active {
+  transform: scale(0.95);
 }
